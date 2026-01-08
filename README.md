@@ -12,7 +12,7 @@ It also fetches **posters** and **descriptions** via the TMDB API to enhance the
 ## 🚀 Try It Live
 
 🌐 Deployed on Streamlit Cloud:  
-👉 https://recflicks.streamlit.app/
+👉 https://rec-flicks.streamlit.app/
 
 ---
 
